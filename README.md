@@ -263,7 +263,7 @@ Transparency is intentional — a naive but honest implementation scores above a
 
 ## 🎥 Demo Video
 
-> 📹 *5-minute demonstration:* [Watch on YouTube](https://youtu.be/YOUR_LINK_HERE)
+> 📹 *5-minute demonstration:* [Watch on YouTube](https://youtu.be/Y_UU7t_-lWY)
 >
 > Covers: zero-dependency proof → server boot → multi-model data → time-series ingestion → pub/sub → web studio → crash recovery → benchmark.
 
