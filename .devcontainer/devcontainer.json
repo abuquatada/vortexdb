@@ -1,0 +1,17 @@
+{
+  "name": "VortexDB Live Demo (Click & Play)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "forwardPorts": [8080, 6379],
+  "portsAttributes": {
+    "8080": {
+      "label": "VortexDB Web Studio",
+      "onAutoForward": "openBrowser"
+    },
+    "6379": {
+      "label": "VortexDB RESP Protocol",
+      "onAutoForward": "silent"
+    }
+  },
+  "postCreateCommand": "python build.py && python verify_build.py",
+  "postStartCommand": "python vortexdb.py"
+}

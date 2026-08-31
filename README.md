@@ -2,11 +2,14 @@
 
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20external-brightgreen.svg)](#-zero-runtime-dependencies)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/abuquatada/vortexdb?quickstart=1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![Tests: 33/33 Passed](https://img.shields.io/badge/tests-33%20passed-success.svg)](#-automated-testing)
 [![Throughput](https://img.shields.io/badge/throughput-185k%2B%20ops%2Fsec-orange.svg)](#-performance-benchmark)
 
 > **VortexDB** is a high-throughput, multi-model in-memory database, time-series streaming engine, and live web studio written from scratch with **100% Python Standard Library**. Zero third-party dependencies, zero CDN assets, zero build step.
+
+> 🎮 **Click & Play for Judges:** Launch the instant [**1-Click GitHub Codespace**](https://codespaces.new/abuquatada/vortexdb?quickstart=1) to interact with the live Web Studio (`http://localhost:8080`) and CLI directly in your browser with zero local installation!
 
 ---
 
